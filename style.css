@@ -1,0 +1,473 @@
+#header{
+    height:120px;
+    width:1400px;
+    background-color:rgb(58, 79, 68);           
+    position: fixed;
+    z-index:2;
+    top: -10px;
+    left: -5px;
+}
+#background{
+    height:1600px;
+    width:1400px;
+    background-color:black;
+    z-index:1;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    left: -5px;
+}
+#background1{
+    height:500px;
+    width:600px;
+    background-color:rgb(169, 169, 169);
+    z-index:1;
+    position: absolute;
+    top:270px;
+    left:80px;
+    border:2px solid black;
+    animation:backg 2s ease-in  4ms  normal;
+    animation-iteration-count: 1;
+    border-radius: 20px;
+    transition: 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+
+}
+@keyframes backg{
+    0%{transform:translateX(-600px);}
+    100%{transform:translateX(45px);}
+}
+
+#background2{
+    height:500px;
+    width:600px;
+    background-color:white;
+    z-index:1;
+    position: absolute;
+    top: 270px;
+    right:80px;
+    border:2px solid black;
+    animation:backgg 2s ease-in 4ms  normal;
+    animation-iteration-count:1;
+    border-radius:20px;
+    transition: 0.3s ease;
+    background-image:url(gymlogg.jpeg);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+
+
+
+}
+@keyframes backgg{
+    0%{transform:translateX(600px);}
+    100%{transform:translateX(-25px);}
+}
+#background2:hover{
+    transform:scale(1.05);
+}
+#background1:hover{
+    transform:scale(1.05);
+}
+#heading{
+    height:160px;
+    width:550px;
+    font-size:50px;
+    background-color:rgb(169, 169, 169);
+    color:black;
+    margin:10px;
+    padding-top: 20px;
+    text-align:center;
+    text-transform: uppercase;
+    font-weight:900px;
+    text-shadow:2px 2px 3px rgba(100, 100, 100, 0.5); 
+
+}
+p{
+    position:absolute;
+    top:150px;
+    left:10px;
+    font-size:20px;
+    color:black;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: capitalize;
+    font-weight:400px;
+
+}
+#gymhead{
+    height:150px;
+    width:150px;
+    background-image:url(gymwrit-removebg-preview.png);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+    position:absolute;
+    left:10px;
+    top: -17px;
+}
+#container{
+    height:100px;
+    width:800px;
+    position:absolute;
+    top:10px;
+    left:220px;
+    display:flex;
+    align-items:flex-end;
+    justify-content: space-evenly;
+    border:2px solid rgb(58, 79, 68);
+
+}
+.file{
+    height:40px;
+    width:100px;
+    color:white;
+    text-transform: capitalize;
+    text-align:center;
+    font-size:20px;
+    font-weight: 700px;
+    text-decoration: double;
+    background-color: rgb(58, 79, 68);
+    border-radius:15px;
+    border:2px solid rgb(58, 79, 68);
+    transition: 0.5s;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    
+
+}
+.file:hover{
+    background-color:rgb(88, 109, 98);
+    
+}
+#join{
+    height:80px;
+    width:160px;
+    color:black;
+    background-color:rgb(58, 79, 68);
+    position:absolute;
+    top:25px;
+    left:1025px;
+    border:1px solid rgb(58, 79, 68);
+    transition:0.5s;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration: none;
+}
+#orange{
+    color:orangered;
+    font-size:50px;
+    text-transform: uppercase;
+    font-weight:900px ;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: 0.3s;
+}
+#now{
+    color:black;
+    font-size:20px;
+    text-transform: uppercase;
+}
+#join:hover{
+    background-color:white ;
+}
+
+#welcome{
+    font-size:35px;
+    color:rgb(247, 68, 3);
+    text-shadow:2px 2px 3px rgba(100, 100, 100, 0.5);
+}
+#welcomepara1{
+    font-size:15px;
+    position:relative;
+    bottom:10px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:600px;
+    color:black;
+
+}
+#welcomestyle{
+    font-size:30px;
+    color:black;
+    font-family:600px;
+    text-transform:capitalize;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#welcomepara2{
+    font-size:20px;
+    color:black;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+}
+#Gallery{
+    height:100px;
+    width:600px;
+    color:rgb(245, 70, 6);
+    text-shadow:2px 2px 3px rgba(100, 100, 100, 0.5);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-transform:uppercase;
+    font-size:70px;
+    position:absolute;
+    top:950px;
+    left:50px;
+}
+#gyminterior{
+    height:80px;
+    width:500px;
+    font-size:50px;
+    position:absolute;
+    top:1000px;
+    left:25px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform:capitalize;
+    text-align:start;
+    
+}
+#header2{
+    height:100px;
+    width:1000px;
+    font-size:80px;
+    font-weight:larger;
+    font-family:Arial, Helvetica, sans-serif;
+    position:absolute;
+    top:100px;
+    left:240px;
+    color:rgb(245, 70, 6) ;
+    text-shadow:1px 1px 3px rgba(0, 0, 0, 0.5);
+    
+
+}
+#aboutpara{
+    height:400px;
+    width:700px;
+    position:absolute;
+    left:620px;
+    top:300px;
+    color:white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-transform: capitalize;
+    font-size:20px;
+    font-weight: 900px;
+
+}
+#welcome2{
+    font-size:30px;
+    color:white;                   
+    
+}
+#para1{
+    font-size:35px;
+    color:white;
+}
+#aboutbg{
+    height:1000px;
+    width:1400px;
+    background-image:url(hihi.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#gymhead2{
+    height:150px;
+    width:150px;
+    background-image:url(gymwrit-removebg-preview.png);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+    position:absolute;
+    right:10px;
+    top: -17px;
+}
+#motivation{
+    font-size:40px;
+    color:rgb(8, 183, 231);
+
+}
+#gymphoto1{
+    height:400px;
+    width:500px;
+    position:absolute;
+    top:300px;
+    left:30px;
+    background-image: url(gymphoto.jpg);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+    transition:0.3s;
+
+}
+#gymphoto1:hover{
+    transform:scale(1.03);
+}
+#serviceheader{
+    height:200px;
+    width:700px;
+    background-color:white;
+    color:black;
+    font-size:80px;
+}
+
+.ph{
+    border:2px solid black;
+    height: 300px;
+    width: 350px;
+    z-index:5;
+    position:absolute;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    z-index:2;
+     animation:effect1 4s ease-in  1.2s  normal;
+    animation-iteration-count: infinite;
+    border-radius: 20px;
+    transition: 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+#ph1{
+    top:850px;
+    left:150px;
+    background-image:url(ph1.jpeg);
+    
+}
+@keyframes effect1{
+    0%{transform:scale(0.2);}
+    25%{transform:scale(0.4);}
+    50%{transform:scale(0.6);}
+    75%{transform:scale(0.8);}
+    100%{transform:scale(1);}
+}
+
+#ph2{
+    top:850px;
+    right:150px;
+    background-image:url(ph2.jpeg);
+    
+    
+
+}
+#ph3{
+   
+    top:1250px;
+    left:150px;
+    background-image:url(ph3.jpeg);
+    
+}
+
+#ph4{
+    top:1250px;
+    right:150px;
+    background-image:url(ph4.jpeg);
+
+}
+#phpara{
+    height:200px;
+    width:900px;
+    position:absolute;
+    left:300px;
+    top:1050px;
+    font-size:60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight:bolder;
+    color:rgb(243, 67, 3);
+    z-index:10;
+}
+#phpara1{
+    color:white;
+    font-size:30px;
+    position:relative;
+    top:0px;
+}
+footer{
+    height:500px;
+    width:1400px;
+    position:absolute;
+    top:1600px;
+    left:-5px;
+    background-color:rgb(84,84,84);
+}
+#company{
+    height:400px;
+    width:400px;
+    font-size:20px;
+    font-weight: 800;
+    background-color:rgb(84,84,84);
+    color:white;
+    position:absolute;
+    left:30px;
+    top:50px;
+}
+#company:hover{
+    text-decoration: underline;
+}
+#Gyms{
+    height:400px;
+    width:400px;
+    font-size:20px;
+    font-weight: 800;
+    background-color:rgb(84,84,84);
+    color:white;
+    position:absolute;
+    left:330px;
+    top:50px;
+}
+#Gyms:hover{
+    text-decoration: underline;
+}
+#members{
+    height:400px;
+    width:400px;
+    font-size:20px;
+    font-weight: 800;
+    background-color:rgb(84,84,84);
+    color:white;
+    position:absolute;
+    left:630px;
+    top:50px;
+}
+#members:hover{
+    text-decoration: underline;
+}
+#icon{
+    height:50px;
+    width:410px;
+    background-color:rgb(84,84,84);
+    position:absolute;
+    left:900px;
+    top:50px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+
+
+}
+.icons{
+    height:100px;
+    width:100px;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+#instaicon{
+    background-image:url(instaicon.png);
+}
+#facebookicon{
+    background-image:url(facebookicon.png);
+}
+#linkdinicon{
+    background-image: url(linkdin.png);
+}
+#inform{
+    height:100px;
+    width:400px;
+    position:absolute;
+    top:270px;
+    left:920px;
+    font-size:25px;
+    color:black;
+    font-weight: 600;
+
+}
